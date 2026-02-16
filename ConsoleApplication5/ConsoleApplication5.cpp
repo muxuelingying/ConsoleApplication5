@@ -2,7 +2,7 @@
 #include <clocale>
 #include <cmath>
 #include <windows.h>
-
+//здания№3
 int main() {
 	SetConsoleOutputCP(CP_UTF8);
 	SetConsoleCP(CP_UTF8);
