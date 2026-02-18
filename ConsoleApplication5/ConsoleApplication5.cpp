@@ -6,6 +6,7 @@
 int main() {
 	SetConsoleOutputCP(CP_UTF8);
 	SetConsoleCP(CP_UTF8);
+	setlocale(LC_ALL, "Russian");
 	std::cout.imbue(std::locale("ru_RU.UTF-8"));
 	std::cout << "КРЕДИТНЫЕ ПЛАТЕЖИ" << std::endl;
 	int Money;
